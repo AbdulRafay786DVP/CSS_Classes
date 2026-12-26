@@ -1,0 +1,24 @@
+h1 {
+    color: rgb(3, 3, 31);
+    font-size: 40px;
+}
+body{
+    background-color: rgb(177, 187, 201);
+} 
+h2{
+  font-family: "Lavishly Yours", cursive;
+  font-weight: 400;
+  font-style: normal;
+}
+.para{
+  font-size: 40px;
+}
+logo{
+  width: 100px;
+  height: 100px;
+}
+logo picture{
+  width: 100px;
+  height: 100px;
+}
+
